@@ -11,10 +11,10 @@ I build secure, well-tested REST APIs with **Java 21, Spring Boot 3, Spring Secu
 
 ## 🛠 Tech stack
 
-**Backend:** Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST · Bean Validation
-**Data:** PostgreSQL · MySQL · H2
-**Testing:** JUnit 5 · Mockito · WebMvcTest · MockMvc · Spring Security Test
-**Tooling:** Git · GitHub Actions · Maven · Swagger/OpenAPI · Docker (basic) · Azure
+- **Backend:** Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST · Bean Validation
+- **Data:** PostgreSQL · MySQL · H2
+- **Testing:** JUnit 5 · Mockito · WebMvcTest · MockMvc · Spring Security Test
+- **Tooling:** Git · GitHub Actions · Maven · Swagger/OpenAPI · Docker (basic) · Azure
 
 ## 📌 Featured projects
 
